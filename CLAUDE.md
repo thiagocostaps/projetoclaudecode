@@ -14,6 +14,20 @@ streamlit run app.py
 
 There are no test, lint, or build commands configured.
 
+## GitHub Repository
+
+**Repository:** https://github.com/thiagocostaps/projetoclaudecode
+
+**Automatic sync:** Every file edit made by Claude Code is automatically committed and pushed to GitHub via a PostToolUse hook configured in `.claude/settings.local.json`. No manual `git push` needed.
+
+**GitHub CLI path (Windows):** `"C:\Program Files\GitHub CLI\gh.exe"`
+**Authenticated user:** `thiagocostaps`
+
+To push manually:
+```bash
+git add . && git commit -m "message" && git push
+```
+
 ## Architecture
 
 This is a **single-file Streamlit app** (`app.py`) — a financial dashboard for Brazilian stock market analysis. All logic lives in that one file.

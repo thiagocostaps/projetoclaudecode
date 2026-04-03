@@ -1,8 +1,21 @@
 {
   "permissions": {
     "allow": [
-      "Bash(git --version)",
-      "Bash(where git:*)"
+      "Bash(git *)",
+      "Bash(\"/c/Program Files/GitHub CLI/gh.exe\" *)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"c:/Users/thiag/Downloads/Projetoclaudecode\" && git add . && git diff --cached --quiet || git commit -m \"auto: update project files\" && git push"
+          }
+        ]
+      }
     ]
   }
 }
